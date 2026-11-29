@@ -22,7 +22,7 @@
     "@fontsource/source-serif-4": "^5.3.1",
     "@sentry/astro": "^10.78.0",
     "@sentry/browser": "^10.78.0",
-    "@sentry/cloudflare": "^10.78.0",
+    "@sentry/cloudflare": "^11.18.0",
     "astro": "^7.4.13"
   },
   "devDependencies": {
